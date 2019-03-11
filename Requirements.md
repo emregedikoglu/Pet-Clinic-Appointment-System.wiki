@@ -12,12 +12,12 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 ## Vision Statement:
  Our aim in this project is to help helpless pets with an appointment system. Pet owners are able to register to this system. And after they logged in to the system they can add their pets. Whenever users want to take an appointment for their pets they can create an appointment by choosing a date and pet name. Also, vets are able to access appointments which are waiting. By this system pet owners are not going to wait in veterinary medicine anymore. 
 ## Feature List:
-* The main feature of the project is to create appointments for their pets in veterinary medicine and a simple accessibility of appointments for vets. Our algorithms are;
-    1. Register Pet
-    2. Create Appointment For pets
+* The main feature of the project is to create appointments for their pets in veterinary medicine and simple accessibility of appointments for vets. Our algorithms are;
+    1. Add Pet
+    2. Create an Appointment For pets
     3. List Appointments For Vet
-* Users can register as pet owner to create new appointments 
-* Users can access  available appointment times for vet.
+* Users can register as a pet owner to create new appointments 
+* Users can access available appointment times.
 * Vet can access all appointments
 * Vet can access pet information.
 * Over-dated appointments are deleted automatically.
