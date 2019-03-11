@@ -1,4 +1,4 @@
-# Pet Clinic
+# Pet Clinic Appointment System
 ## Team Members:
 Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 ## Table of Contents:
