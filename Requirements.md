@@ -26,4 +26,6 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 ## Key Use Cases:
 ## UML Use Case Diagram:
 ## Architecture:
+Front/Backend: Java, spring Framework, java Script.
+Data Base: MySql
  
