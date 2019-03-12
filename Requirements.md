@@ -51,7 +51,7 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 ## UML Use Case Diagram:
 ![](https://github.com/emregedikoglu/petclinicappointmentsystem/blob/master/Use%20Case%20Diagram%20Profile%20Management.jpg)
 
- ![](https://github.com/emregedikoglu/petclinicappointmentsystem/blob/master/Use%20Case%20Diagram%20Appointment%20System.jpg)
+![](https://github.com/emregedikoglu/petclinicappointmentsystem/blob/master/Use%20Case%20Diagram%20Appointment%20System.jpg)
 ## Architecture:
 Front/Backend: Java, spring Framework, java Script.
 
