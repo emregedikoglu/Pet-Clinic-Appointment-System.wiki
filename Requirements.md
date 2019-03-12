@@ -22,6 +22,7 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 * Vet can access pet information.
 * Over-dated appointments are deleted automatically.
 ## Domain Analysis:
+![](https://hizliresim.com/k9DlEv)
 ## UI Sketches:
 ## Key Use Cases:
 ## UML Use Case Diagram:
