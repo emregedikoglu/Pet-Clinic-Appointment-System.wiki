@@ -57,7 +57,7 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 ## Architecture:
 * Backend: Java, Spring Framework
 
-* Frontend: Javascript, HTML5, CSS3
+* Frontend: JSP, Javascript, HTML5, CSS3
 
 * Database: MySQL
  
