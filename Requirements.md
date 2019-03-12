@@ -1,4 +1,6 @@
 # Pet Clinic Appointment System
+## Group Name:
+Cankaya Software Surfers
 ## Team Members:
 Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 ## Table of Contents:
