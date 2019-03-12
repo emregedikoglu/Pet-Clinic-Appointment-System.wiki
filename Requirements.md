@@ -25,25 +25,25 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 ![aaa](https://github.com/emregedikoglu/petclinicappointmentsystem/blob/master/Domain%20Analysis.jpg)
 ## UI Sketches:
 ## Key Use Cases:
-## User Log In/Register
+### User Log In/Register:
 1. A user presses the register button
 2. A user enters information and sets a password
 3. The User Logs in as their user type via user selector
 4. The user directs to the homepage via browser
 5. Each user are able to access different types of data
-## Adding Pets For Pet Owners
+###  Adding Pets For Pet Owners:
 1. User type pet owner presses to button add pet from their own homepage
 2. Browser directs to the pet adding page which contains pet information entering area.
 3. User enters his/her pet's information
 4. User presses add button
 5. Pet is now added to pet table 
-## Creating Appointment For Pet Owners
+###  Creating Appointment For Pet Owners:
 1. To create a appointmen users need to already added a pet
 2. Sytem wants user to select a added pet by that user
 3. User can select an availible appointment time from a drop down text field.
 4. After selecting time, user have to press create button to save and reserve that time for appointment.
 5. Also pet owners are able to see their appointments by the see appointments button.
-## Viewing Appointments By Vet
+###  Viewing Appointments By Vet:
 1. Requires to log in as user type vet
 2. Vets homepage contains a view appointments button
 3. By pressing view appointments button vets are able to see all appointments which pet owners reserve.
