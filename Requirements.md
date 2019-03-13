@@ -28,7 +28,7 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 ## UML Use Case Diagram:
 ![](https://lh5.googleusercontent.com/3wy3soLzRNqKsXE905ZuC23Da2JHdkBXOY4Gt_jDbXiN3dK9d2eW03erG-Xbd4wBcmXAr8IS7vz2w5aymmMSzt-YsjS9lAY4xdkvuAkM)
 
-![](https://lh4.googleusercontent.com/Ap_jnXNN98vYTe8bv9R6RFsiKPjLlk1DBtvKNdn-LFD1jW-UKp2WsGd1Boa8efd0RD65f-Pv4o3_mvcJ7SrhhPCNHU1ZXJF4-cqoMx0c)
+![](https://lh4.googleusercontent.com/G5yvR6rKj-i0-YZxhWO3WA5cKbQenGtFq4YFBaCvokSVqR9xNWM3mH-_YKIBD2F3pXOqOaqu7QDjLf97BGaFsbBNKSPULU1mMuJi-NzXb3pjEsHymfL_VB_2FxxxxeGI1FTcibme)
 ## UI Sketches:
 ### Login Page:
 ![](https://lh3.googleusercontent.com/huGaq3vMz59k_ITQIAyse8ABLdJamVa8tR3wGxLlrNYxVKLs06Q2mvv-f6CpRI4onLMjH5OYjkaKsbI6WA-_3OlN300xgVLv-bJlZCGl)
