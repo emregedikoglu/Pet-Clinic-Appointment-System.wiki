@@ -24,7 +24,7 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 * Vet can access pet information.
 * Over-dated appointments are deleted automatically.
 ## Domain Analysis:
-![](https://lh5.googleusercontent.com/dFbsgmmUFo96H-hsshM3hO0Wgp2Ezyf0JayB1sR1zwR9UK_KhJ0JpK0y5BIw-I8-hwjSNchycyMm5-msWNEbuEgs9MTw_gqHzCQ-ZC9P)
+![](https://lh6.googleusercontent.com/BPHgrsSLS4LeGJ1YhagJha4VamD0DJYLXvRRAC6LcK-YxY4pIqjpTf49goybU-qUwkuKPlC0Sh3ORXsh8QSjoRRwFdYuSS5mzMFufaQXrR13aIcx19ex_PC2cFuinoH4RFew_GKG)
 ## UML Use Case Diagram:
 ![](https://lh6.googleusercontent.com/-lxagXP0MhmFNxqYgM3i-BOLXY2-9r4zEE5XNGA1cYtX726MLnGaJqFOZnfp_Jcr90yr8H2DMxQ6_R3dlKH9Ql6dG1YNXofHqjz757G9f3PmgzNHtQiC7iVw5VluOXpvmfG5vUk0)
 
