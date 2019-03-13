@@ -36,18 +36,23 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 ![](https://lh5.googleusercontent.com/cSQpwVDbGQWZqaNT39lVgdF-fzv8_HaKuyptt5-ZpPoOYufJCUz9yu448Z3ZLET8JeN4b6t1Ccta63zmHQ16k1ZvY5uFEKYhFjcP-ezt)
 ### Home Page:
 Home page is the page where the pet owner users are redirected to the system after login.
+
 ![](https://lh3.googleusercontent.com/nuY-3zY7QmcUDzSh99jA2JCvxzaM3YthPEHRiK0jAIidjhZNmz6jJAMNoHyX3qABgBr6fhfjghb6vRrr3ohe_hHZpdOQr_NEhZtDbjp8)
 ### My Pets Page:
 My pets page is the page where the pet owner users can view the pets they have saved in the system.
+
 ![](https://lh4.googleusercontent.com/tI90ddmeOS6DLfI7QJCb599PQyTlpK1UYHRK6TR-cTb5Kn2DgWVnlx9B250ssfn1tZdPTABQqKDqQEeouZHJRDdYyY9IhJS6U2-VVLwl)
 ### My Appointments Page:
 My appointments page is the page where the pet owner users can view the appointments they have saved in the system.
+
 ![](https://lh3.googleusercontent.com/mzZUFUPMsYqYjb9LIv2WF0aqggO8L2zhFisXvQXZZYoP-1dXvIsGqkmS4U94wwjVhR1HXclwrM32vumiUL4ErmiwelWBjhBcflPTrsTt)
 ### Get Appointment Page:
 Get appointment page is the page where the pet owner users can request an appointment from the system.
+
 ![](https://lh5.googleusercontent.com/4I5HMWU02mxIUcX4ftPY6pldey7To4Kg97cVfXLIFlqEsG4d9yV9oIn9bqj6HjTHiJs_sRKOlZ4A_o3BsabcCafEiI26nv1KYccuSwMq)
 ### All Appointments Page:
 The all appointments page is the page where vet users view all appointments in the system.
+
 ![](https://lh6.googleusercontent.com/5ZEEzI0NbsWmTwLj_kh_nEaYUTRAW6Bi4DXgY7sBEATr9kzPUHW8XMvVw6_h1_bvJbb6RKmiZxITZ1dOuA7YWQ_qZWbZaOFEQy_ojseU)
 ## Key Use Cases:
 ###  User Log In/Register:
