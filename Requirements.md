@@ -26,7 +26,7 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 ## Domain Analysis:
 ![](https://lh5.googleusercontent.com/dFbsgmmUFo96H-hsshM3hO0Wgp2Ezyf0JayB1sR1zwR9UK_KhJ0JpK0y5BIw-I8-hwjSNchycyMm5-msWNEbuEgs9MTw_gqHzCQ-ZC9P)
 ## UML Use Case Diagram:
-![](https://lh5.googleusercontent.com/3wy3soLzRNqKsXE905ZuC23Da2JHdkBXOY4Gt_jDbXiN3dK9d2eW03erG-Xbd4wBcmXAr8IS7vz2w5aymmMSzt-YsjS9lAY4xdkvuAkM)
+![](https://lh6.googleusercontent.com/-lxagXP0MhmFNxqYgM3i-BOLXY2-9r4zEE5XNGA1cYtX726MLnGaJqFOZnfp_Jcr90yr8H2DMxQ6_R3dlKH9Ql6dG1YNXofHqjz757G9f3PmgzNHtQiC7iVw5VluOXpvmfG5vUk0)
 
 ![](https://lh4.googleusercontent.com/G5yvR6rKj-i0-YZxhWO3WA5cKbQenGtFq4YFBaCvokSVqR9xNWM3mH-_YKIBD2F3pXOqOaqu7QDjLf97BGaFsbBNKSPULU1mMuJi-NzXb3pjEsHymfL_VB_2FxxxxeGI1FTcibme)
 ## UI Sketches:
