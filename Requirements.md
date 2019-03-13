@@ -24,11 +24,11 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 * Vet can access pet information.
 * Over-dated appointments are deleted automatically.
 ## Domain Analysis:
-![aaa](https://github.com/emregedikoglu/petclinicappointmentsystem/blob/master/Domain%20Analysis.jpg)
+![](https://lh5.googleusercontent.com/dFbsgmmUFo96H-hsshM3hO0Wgp2Ezyf0JayB1sR1zwR9UK_KhJ0JpK0y5BIw-I8-hwjSNchycyMm5-msWNEbuEgs9MTw_gqHzCQ-ZC9P)
 ## UML Use Case Diagram:
-![](https://github.com/emregedikoglu/petclinicappointmentsystem/blob/master/Use%20Case%20Diagram%20Profile%20Management.jpg)
+![](https://lh5.googleusercontent.com/3wy3soLzRNqKsXE905ZuC23Da2JHdkBXOY4Gt_jDbXiN3dK9d2eW03erG-Xbd4wBcmXAr8IS7vz2w5aymmMSzt-YsjS9lAY4xdkvuAkM)
 
-![](https://github.com/emregedikoglu/petclinicappointmentsystem/blob/master/Use%20Case%20Diagram%20Appointment%20System.jpg)
+![](https://lh4.googleusercontent.com/Ap_jnXNN98vYTe8bv9R6RFsiKPjLlk1DBtvKNdn-LFD1jW-UKp2WsGd1Boa8efd0RD65f-Pv4o3_mvcJ7SrhhPCNHU1ZXJF4-cqoMx0c)
 ## UI Sketches:
 ### Login Page:
 ![](https://lh3.googleusercontent.com/huGaq3vMz59k_ITQIAyse8ABLdJamVa8tR3wGxLlrNYxVKLs06Q2mvv-f6CpRI4onLMjH5OYjkaKsbI6WA-_3OlN300xgVLv-bJlZCGl)
