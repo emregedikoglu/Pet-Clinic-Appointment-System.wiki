@@ -31,29 +31,29 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 ![](https://lh4.googleusercontent.com/G5yvR6rKj-i0-YZxhWO3WA5cKbQenGtFq4YFBaCvokSVqR9xNWM3mH-_YKIBD2F3pXOqOaqu7QDjLf97BGaFsbBNKSPULU1mMuJi-NzXb3pjEsHymfL_VB_2FxxxxeGI1FTcibme)
 ## UI Sketches:
 ### Login Page:
-![](https://lh3.googleusercontent.com/huGaq3vMz59k_ITQIAyse8ABLdJamVa8tR3wGxLlrNYxVKLs06Q2mvv-f6CpRI4onLMjH5OYjkaKsbI6WA-_3OlN300xgVLv-bJlZCGl)
+![](https://lh6.googleusercontent.com/KLbgnKDg772AV571XbpqQNUcgOW21jHyC64EUmM7TLW3kTTzEUFsIOoYbBmOnMTOAgeTpO6y6U69AgiZHOqN2r1bHL6_9RO2u370kA7i=s911)
 ### Register Page:
-![](https://lh5.googleusercontent.com/cSQpwVDbGQWZqaNT39lVgdF-fzv8_HaKuyptt5-ZpPoOYufJCUz9yu448Z3ZLET8JeN4b6t1Ccta63zmHQ16k1ZvY5uFEKYhFjcP-ezt)
+![](https://lh5.googleusercontent.com/Qy44AuliD-FAc3OTG8c12wCbcmFHWesMxLPRiE-bqAhxvUEkC1JgPdlRmSRk1PGef2DPmH09b79C63Qwzkjvi255zMNx6NrCjqAxXvNR=s911)
 ### Home Page:
 Home page is the page where the pet owner users are redirected to the system after login.
 
-![](https://lh3.googleusercontent.com/nuY-3zY7QmcUDzSh99jA2JCvxzaM3YthPEHRiK0jAIidjhZNmz6jJAMNoHyX3qABgBr6fhfjghb6vRrr3ohe_hHZpdOQr_NEhZtDbjp8)
+![](https://lh6.googleusercontent.com/zkZvFM5TtdlvinmjgkjkrxU5zZRzS5tJTIooopJmdo949nxoWfUNDvniA5sXVezcp3R5kI1F0HYZs8tUywkjkbM-CLzdcl4WjNZm9KFp=s912)
 ### My Pets Page:
 My pets page is the page where the pet owner users can view the pets they have saved in the system.
 
-![](https://lh4.googleusercontent.com/tI90ddmeOS6DLfI7QJCb599PQyTlpK1UYHRK6TR-cTb5Kn2DgWVnlx9B250ssfn1tZdPTABQqKDqQEeouZHJRDdYyY9IhJS6U2-VVLwl)
+![](https://lh3.googleusercontent.com/KvGnigG3MPIfwRTu12OWsvS8TOr138qPobxCiJfLj_lExjtEGJw4XYbc0JlSpc4Z07ge6-HG9t6TjxvaAKMl3PialhGeVuyt6si-jDQ2=s1138)
 ### My Appointments Page:
 My appointments page is the page where the pet owner users can view the appointments they have saved in the system.
 
-![](https://lh3.googleusercontent.com/mzZUFUPMsYqYjb9LIv2WF0aqggO8L2zhFisXvQXZZYoP-1dXvIsGqkmS4U94wwjVhR1HXclwrM32vumiUL4ErmiwelWBjhBcflPTrsTt)
+![](https://lh3.googleusercontent.com/DJYHImgojaHitPKQqA_k2oYMHfHQSjc7DLowg2Fde4-eU5UbgxK0UaTEEuhI8t5srVJgYSa24u5NgrnAZrTGitC6skcNQ_N1uISuNpxb=s1139)
 ### Get Appointment Page:
 Get appointment page is the page where the pet owner users can request an appointment from the system.
 
-![](https://lh5.googleusercontent.com/4I5HMWU02mxIUcX4ftPY6pldey7To4Kg97cVfXLIFlqEsG4d9yV9oIn9bqj6HjTHiJs_sRKOlZ4A_o3BsabcCafEiI26nv1KYccuSwMq)
+![](https://lh6.googleusercontent.com/KaqFWV48IYZ2jPXbQkszflvsDBp7F9ACLHx5dOG0QMgwX0z7buVpBadOyu-4WKt0ScfSlz7TFFf2L-FghW_WP_5C7pdCNMHKLJI2FvdY=s1139)
 ### All Appointments Page:
 The all appointments page is the page where vet users view all appointments in the system.
 
-![](https://lh6.googleusercontent.com/5ZEEzI0NbsWmTwLj_kh_nEaYUTRAW6Bi4DXgY7sBEATr9kzPUHW8XMvVw6_h1_bvJbb6RKmiZxITZ1dOuA7YWQ_qZWbZaOFEQy_ojseU)
+![](https://lh4.googleusercontent.com/kJGaE2JOpV1yaXh_rChpVrnzFuWlC9XNrKxOHYuxKBC9pNwk-3F19ir1uyDfdoYuVhCCc-YbUjI64_SSibG3fqxSYeXBDHkNam2fGPNY=s1137)
 ## Key Use Cases:
 ###  User Log In/Register:
 1. A user presses the register button
