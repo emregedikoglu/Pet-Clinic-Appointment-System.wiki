@@ -31,29 +31,29 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 ![](https://lh4.googleusercontent.com/G5yvR6rKj-i0-YZxhWO3WA5cKbQenGtFq4YFBaCvokSVqR9xNWM3mH-_YKIBD2F3pXOqOaqu7QDjLf97BGaFsbBNKSPULU1mMuJi-NzXb3pjEsHymfL_VB_2FxxxxeGI1FTcibme)
 ## UI Sketches:
 ### Login Page:
-![](https://lh6.googleusercontent.com/KLbgnKDg772AV571XbpqQNUcgOW21jHyC64EUmM7TLW3kTTzEUFsIOoYbBmOnMTOAgeTpO6y6U69AgiZHOqN2r1bHL6_9RO2u370kA7i=s911)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/Login.png)
 ### Register Page:
-![](https://lh5.googleusercontent.com/Qy44AuliD-FAc3OTG8c12wCbcmFHWesMxLPRiE-bqAhxvUEkC1JgPdlRmSRk1PGef2DPmH09b79C63Qwzkjvi255zMNx6NrCjqAxXvNR=s911)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/Register.png)
 ### Home Page:
 Home page is the page where the pet owner users are redirected to the system after login.
 
-![](https://lh6.googleusercontent.com/zkZvFM5TtdlvinmjgkjkrxU5zZRzS5tJTIooopJmdo949nxoWfUNDvniA5sXVezcp3R5kI1F0HYZs8tUywkjkbM-CLzdcl4WjNZm9KFp=s912)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/Home.png)
 ### My Pets Page:
 My pets page is the page where the pet owner users can view the pets they have saved in the system.
 
-![](https://lh3.googleusercontent.com/KvGnigG3MPIfwRTu12OWsvS8TOr138qPobxCiJfLj_lExjtEGJw4XYbc0JlSpc4Z07ge6-HG9t6TjxvaAKMl3PialhGeVuyt6si-jDQ2=s1138)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/My%20Pets.png)
 ### My Appointments Page:
 My appointments page is the page where the pet owner users can view the appointments they have saved in the system.
 
-![](https://lh3.googleusercontent.com/DJYHImgojaHitPKQqA_k2oYMHfHQSjc7DLowg2Fde4-eU5UbgxK0UaTEEuhI8t5srVJgYSa24u5NgrnAZrTGitC6skcNQ_N1uISuNpxb=s1139)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/My%20Appointments.png)
 ### Get Appointment Page:
 Get appointment page is the page where the pet owner users can request an appointment from the system.
 
-![](https://lh6.googleusercontent.com/KaqFWV48IYZ2jPXbQkszflvsDBp7F9ACLHx5dOG0QMgwX0z7buVpBadOyu-4WKt0ScfSlz7TFFf2L-FghW_WP_5C7pdCNMHKLJI2FvdY=s1139)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/Get%20Appointment.png)
 ### All Appointments Page:
 The all appointments page is the page where vet users view all appointments in the system.
 
-![](https://lh4.googleusercontent.com/kJGaE2JOpV1yaXh_rChpVrnzFuWlC9XNrKxOHYuxKBC9pNwk-3F19ir1uyDfdoYuVhCCc-YbUjI64_SSibG3fqxSYeXBDHkNam2fGPNY=s1137)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/All%20Appointments.png)
 ## Key Use Cases:
 ###  User Log In/Register:
 1. A user presses the register button
