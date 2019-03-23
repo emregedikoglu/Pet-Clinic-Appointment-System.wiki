@@ -51,4 +51,3 @@ Get appointment page is the page where the pet owner users can request an appoin
 The all appointments page is the page where vet users view all appointments in the system.
 
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/All%20Appointments.png)
-## Key Use Cases:
