@@ -24,11 +24,11 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 * Vet can access pet information.
 * Over-dated appointments are deleted automatically.
 ## Domain Analysis:
-![](https://lh6.googleusercontent.com/BPHgrsSLS4LeGJ1YhagJha4VamD0DJYLXvRRAC6LcK-YxY4pIqjpTf49goybU-qUwkuKPlC0Sh3ORXsh8QSjoRRwFdYuSS5mzMFufaQXrR13aIcx19ex_PC2cFuinoH4RFew_GKG)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/Domain%20Analysis.jpg)
 ## UML Use Case Diagram:
-![](https://lh6.googleusercontent.com/-lxagXP0MhmFNxqYgM3i-BOLXY2-9r4zEE5XNGA1cYtX726MLnGaJqFOZnfp_Jcr90yr8H2DMxQ6_R3dlKH9Ql6dG1YNXofHqjz757G9f3PmgzNHtQiC7iVw5VluOXpvmfG5vUk0)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/Use%20Case%20Diagram%20Profile%20Management.jpg)
 
-![](https://lh4.googleusercontent.com/G5yvR6rKj-i0-YZxhWO3WA5cKbQenGtFq4YFBaCvokSVqR9xNWM3mH-_YKIBD2F3pXOqOaqu7QDjLf97BGaFsbBNKSPULU1mMuJi-NzXb3pjEsHymfL_VB_2FxxxxeGI1FTcibme)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/Use%20Case%20Diagram%20Appointment%20System.jpg)
 ## UI Sketches:
 ### Login Page:
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/Login.png)
