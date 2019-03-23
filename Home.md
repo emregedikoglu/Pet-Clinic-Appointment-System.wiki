@@ -3,4 +3,4 @@ Welcome to the Cankaya-Software-Surfers's Pet Clinic Appointment System Project 
 
 * [Requirements](https://github.com/emregedikoglu/petclinicappointmentsystem/wiki/Requirements)
 
-* Design
+* [Design](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/wiki/Design)
