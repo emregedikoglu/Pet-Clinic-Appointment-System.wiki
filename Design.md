@@ -78,6 +78,9 @@ The all appointments page is the page where vet users view all appointments in t
 2. Vet's homepage contains a view appointments button
 3. By pressing view appointments button, vets are able to see all appointments which pet owners reserve
 4. Vets can see their free and busy time via that table
+
+## UML Class diagram:
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/UML%20CLASS%20DIAGRAM.jpg)
 ## Architecture:
 Pet clinic appointment system is a web project. In developing this web project, we will use the Java as the software language. We will develop our project using the MVC architecture. For this reason, we will use Spring Framework which is compatible with Java.
 
