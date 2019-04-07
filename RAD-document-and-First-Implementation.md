@@ -48,6 +48,8 @@ Our system supports about any browser and device with internet connection.
 
 **e.Implementation**
 
+In our project we use java and spring framework with MySQL database system.
+
 **f.Interface**
 
  The interface is working in all browsers and they are different for each user like vet and pet owner.
