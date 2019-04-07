@@ -35,7 +35,7 @@ All systems that own a browser and internet connection.
 **ii.Functional requirements**
 
 **iii.Non functional requirements**
-
+## 
 **a.Usability**
 
 1. After login, the user can make an appointment based on the criteria set by the admin and look at the appointment date.
@@ -71,7 +71,7 @@ In our project, we use java and spring framework with MySQL database system.
 Ownership and idea are specific for us except frameworks.
 
 **iv.System models**
-
+## 
 **a.Scenarios**
 
 **b.Use case model**
