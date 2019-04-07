@@ -10,7 +10,7 @@ Aim of this document is; delineate the Project which called as Pet Clinic Appoin
 
 **iii. Objectives and success criteria of the project**
 
- By creating a pet appointment system our objective is making a simple and user-friendly system that pet owners can add their pets and take appointments from vets and also vets can easily view all appointments with several clicks. Our success criteria is a fluently and fully functional appointment creater for pet-owners.
+ By creating a pet appointment system our objective is making a simple and user-friendly system that pet owners can add their pets and take appointments from vets and also vets can easily view all appointments with several clicks. Our success criteria is a fluently and fully functional appointment creator for pet-owners.
 
 **iv. Definitions, acronyms, and abbreviations**
 
@@ -19,8 +19,11 @@ Aim of this document is; delineate the Project which called as Pet Clinic Appoin
 **vi.Overview**
 
 **2.Current system**
+Java, spring framework and MySQL are all connected during creating our system.
 
 **3.Proposed system**
+
+All systems that own a browser and internet connection.
 
 **i.Overview**
 
