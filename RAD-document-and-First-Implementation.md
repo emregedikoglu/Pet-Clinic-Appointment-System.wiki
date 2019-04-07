@@ -1,14 +1,14 @@
 # RAD document and First Implementation
 
-**1. **Introduction**
+**1. Introduction**
 
-**i. **Purpose of the system**
+**i. Purpose of the system**
 
 Aim of this document is; delineate the Project which called as Pet Clinic Appointment System. We do a site for pet owners who want to make an appointment with their pets and for vet who want to see their appointment.
 
-**ii. **Scope of the system**
+**ii. Scope of the system**
 
-**iii. **Objectives and success criteria of the project**
+**iii. Objectives and success criteria of the project**
 
  By creating a pet appointment system our objective is making a simple and user-friendly system that pet owners can add their pets and take appointments from vets and also vets can easily view all appointments with several clicks. Our success criteria is a fluently and fully functional appointment creater for pet-owners.
 
