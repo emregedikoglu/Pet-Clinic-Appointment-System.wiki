@@ -1,75 +1,75 @@
 # RAD document and First Implementation
 
-1. **Introduction**
+**1. **Introduction**
 
-i. **Purpose of the system**
+**i. **Purpose of the system**
 
 Aim of this document is; delineate the Project which called as Pet Clinic Appointment System. We do a site for pet owners who want to make an appointment with their pets and for vet who want to see their appointment.
 
-ii. **Scope of the system**
+**ii. **Scope of the system**
 
-iii. **Objectives and success criteria of the project**
+**iii. **Objectives and success criteria of the project**
 
  By creating a pet appointment system our objective is making a simple and user-friendly system that pet owners can add their pets and take appointments from vets and also vets can easily view all appointments with several clicks. Our success criteria is a fluently and fully functional appointment creater for pet-owners.
 
-iv. **Definitions, acronyms, and abbreviations**
+**iv. Definitions, acronyms, and abbreviations**
 
-v.**References**
+**v.References**
 
-vi.**Overview**
+**vi.Overview**
 
-2.**Current system**
+**2.Current system**
 
-3.**Proposed system**
+**3.Proposed system**
 
-i.**Overview**
+**i.Overview**
 
-ii.**Functional requirements**
+**ii.Functional requirements**
 
-iii.**Non functional requirements**
+**iii.Non functional requirements**
 
-a.**Usability**
+**a.Usability**
 
 1. After login, the user can make an appointment based on the criteria set by the admin and look at the appointment date.
 2. The appointments can be displayed in list format.
 3. Exit to exit the system is sufficient.
 
-b.**Reliability**
+**b.Reliability**
 
  Appointment system has own security system for users which does not allow access of other users information and other owners pets.
 
-c.**Performance**
+**c.Performance**
 
 There is no problem in performance. Our minimum requirement is a standard computer with electrical and internet connection.
 
-d.**Supportability**
+**d.Supportability**
 
 Our system supports about any browser and device with internet connection.
 
-e.**Implementation**
+**e.Implementation**
 
-f.**Interface**
+**f.Interface**
 
  The interface is working in all browsers and they are different for each user like vet and pet owner.
 
-g.**Packaging**
+**g.Packaging**
 
  Our system is accessible via all browsers and all systems which have an internet connection.
 
-h.**Legal**
+**h.Legal**
 
 Ownership and idea are specific for us except frameworks.
 
-4.**System models**
+**4.System models**
 
-a.**Scenarios**
+**a.Scenarios**
 
-b.**Use case model**
+**b.Use case model**
 
-c.**Object model**
+**c.Object model**
 
-d.**Dynamic model**
+**d.Dynamic model**
 
-e.**User interface—navigational paths and screen mock-ups**
+**e.User interface—navigational paths and screen mock-ups**
 
-5.**Glossary**
+**5.Glossary**
