@@ -1,6 +1,6 @@
 # RAD document and First Implementation
 
-**1. Introduction**
+## 1. Introduction
 
 **i. Purpose of the system**
 
@@ -22,11 +22,11 @@ We aim to ensure those pet owners to do not wait in pet clinics and can make app
 
 Appointment system applied in hospitals are applied in veterinary clinics. Users log in to the page and become a member. After the completion of the process of being able to make an appointment by selecting the appointment day and time system. Also, the veterinarians can see the appointments waiting.
 
-**2.Current system**
+## 2.Current system
 
 Java, spring framework and MySQL are all connected during creating our system.
 
-**3.Proposed system**
+## 3.Proposed system
 
 All systems that own a browser and internet connection.
 
@@ -102,7 +102,7 @@ Ownership and idea are specific for us except frameworks.
 
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/All%20Appointments.png)
 
-**4.Glossary**
+## 4.Glossary
 
 Java: Programming language
 
