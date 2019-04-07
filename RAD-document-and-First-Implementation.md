@@ -1,4 +1,3 @@
-# RAD document and First Implementation
 
 # 1. Introduction
 
