@@ -3,6 +3,7 @@
 1. Introduction
 
 i. Purpose of the system
+Aim of this document is; delineate the Project which called as Pet Clinic Appointment System. We do a site for pet owners who want to make an appointment with their pets and for vet who want to see their appointment.
 
 ii. Scope of the system
 
@@ -27,14 +28,19 @@ ii.Functional requirements
 iii.Non functional requirements
 
 a.Usability
+1.After login, the user can make an appointment based on the criteria set by the admin and look at the appointment date.
+2. The appointments can be displayed in list format.
+3. Exit to exit the system is sufficient.
 
 b.Reliability
 
  Appointment system has own security system for users which does not allow access of other users information and other owners pets.
 
 c.Performance
+There is no problem in performance. Our minimum requirement is a standard computer with electrical and internet connection.
 
 d.Supportability
+Our system supports about any browser and device with internet connection.
 
 e.Implementation
 
