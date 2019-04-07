@@ -18,6 +18,8 @@ We aim to ensure those pet owners to do not wait in pet clinics and can make app
 
 MVC: Model View Controller is for making the understanding and looking basic and useful for the future.
 
+IDE: An integrated development environment (IDE) is a software suite that consolidates basic tools required to write and test software.
+
 ## v.References
 
 * [MySql](https://www.mysql.com/) 
