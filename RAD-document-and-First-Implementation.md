@@ -20,7 +20,17 @@ MVC: Model View Controller is for making the understanding and looking basic and
 
 ## v.References
 
+* [MySql](https://www.mysql.com/) 
 
+* [Spring Tool Suite IDE](https://spring.io/tools3/sts/all)
+
+* [Spring Framework](https://spring.io)
+
+* [Java Programming Language](https://www.java.com/tr/download/)
+
+* [Udemy](https://www.udemy.com)
+
+* [Stack Overflow](https://stackoverflow.com/)
 
 ## vi.Overview
 
