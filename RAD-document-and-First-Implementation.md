@@ -16,6 +16,8 @@ We aim to ensure those pet owners to do not wait in pet clinics and can make app
 
 ## iv. Definitions, acronyms, and abbreviations
 
+MVC: Model View Controller is for making the understanding and looking basic and useful for future.
+
 ## v.References
 
 ## vi.Overview
