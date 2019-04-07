@@ -28,13 +28,16 @@ Java, spring framework and MySQL are all connected during creating our system.
 
 ## 3.Proposed system
 
-All systems that own a browser and internet connection.
-
 **i.Overview**
+
+Any operating system and any browser that owns internet connection are able to run the system.
 
 **ii.Functional requirements**
 
+All systems that own a browser and internet connection have to run our system.
+
 **iii.Non functional requirements**
+
 ## 
 **a.Usability**
 
