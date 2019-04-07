@@ -8,7 +8,7 @@ The aim of this document is; delineate the Project which called a Pet Clinic App
 
 ## ii. The scope of the system
 
-We aim to ensure those pet owners to do not wait in pet clinics and can make appointments easily. On the other hand, we provide to see waiting appointments for vets. Our pet owners who want to make an appointment and our vets who want to see their appointments will benefit from the system. Our goal is to create a system that helps to establish more clear and comprehensive communication between vets and pet owners. We use Java programming language in our project. We are implementing our project using the Spring Framework and MySQL. Spring framework will allow us to create a web project with MVC architecture using java language. There are three types of users: admin, pet owner and vet. Pet owner refers to the pet owner registered in the system. The pet owner can register directly to the system and at the end of this process becomes a registered user. Pet owners can enter the program with the password they create. The admin can access all pages in the system. The pet owner can select an active date and pet and make an appointment from the system. The pet owner can display a list of appointments that have been received. The veterinarian can display a list of all appointments registered in the system. Users can log out of the system.
+We aim to ensure those pet owners to do not wait in pet clinics and can make appointments easily. On the other hand, we provide to see waiting appointments for vets. Our pet owners who want to make an appointment and our vets who want to see their appointments will benefit from the system. Our goal is to create a system that helps to establish more clear and comprehensive communication between vets and pet owners. We use Java programming language in our project. We are implementing our project using the Spring Framework and MySQL. Spring framework will allow us to create a web project with MVC architecture using java language. There are three types of users: admin, pet owner, and vet. Pet owner refers to the pet owner registered in the system. The pet owner can register directly to the system and at the end of this process becomes a registered user. Pet owners can enter the program with the password they create. The admin can access all pages in the system. The pet owner can select an active date and pet and make an appointment from the system. The pet owner can display a list of appointments that have been received. The veterinarian can display a list of all appointments registered in the system. Users can log out of the system.
 
 ## iii. Objectives and success criteria of the project
 
@@ -16,9 +16,11 @@ We aim to ensure those pet owners to do not wait in pet clinics and can make app
 
 ## iv. Definitions, acronyms, and abbreviations
 
-MVC: Model View Controller is for making the understanding and looking basic and useful for future.
+MVC: Model View Controller is for making the understanding and looking basic and useful for the future.
 
 ## v.References
+
+
 
 ## vi.Overview
 
@@ -44,16 +46,16 @@ Any operating system and any browser that owns internet connection are able to r
 5. Each user are able to access different types of data
 ###  Adding Pets For Pet Owners:
 1. The user type pet owner presses to button add pet from their own homepage
-2. Browser redirects to the pet adding page which contains pet information entering area
-3. User enters his/her pet's information
+2. Browser redirects to the pet adding a page which contains pet information entering the area
+3. A user enters his/her pet's information
 4. User presses add button
 5. Pet is now added to pet table 
 ###  Creating Appointment For Pet Owners:
-1. To create an appointment, users need to already added a pet
-2. System wants user to select an added pet by that user
-3. User can select an available appointment date from a drop down text field
-4. After selecting date, user have to press create button to save and reserve that date for appointment
-5. Also pet owners are able to see their appointments by the see appointments button
+1. To create an appointment, users need to already add a pet
+2. The system wants the user to select an added pet by that user
+3. A user can select an available appointment date from a drop down text field
+4. After selecting a date, user have to press create the button to save and reserve that date for appointment
+5. Also, pet owners are able to see their appointments by the see appointments button
 ###  Viewing Appointments By Vet:
 1. Requires to log in as user type vet
 2. Vet's homepage contains a view appointments button
@@ -112,7 +114,7 @@ Ownership and idea are specific for us except frameworks.
 
 6.Vets can see all appointments when the pressed "All Appointments" button.
 
-7.Vets or pet owners pressed "Log out" button for exit the system.
+7.Vets or pet owners pressed the "Log out" button for exit the system.
 
 ### b.Use case model
 
