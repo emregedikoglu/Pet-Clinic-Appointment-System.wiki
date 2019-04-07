@@ -62,7 +62,7 @@ In our project we use java and spring framework with MySQL database system.
 
 Ownership and idea are specific for us except frameworks.
 
-**4.System models**
+**iv.System models**
 
 **a.Scenarios**
 
@@ -94,4 +94,4 @@ Ownership and idea are specific for us except frameworks.
 
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/All%20Appointments.png)
 
-**5.Glossary**
+**4.Glossary**
