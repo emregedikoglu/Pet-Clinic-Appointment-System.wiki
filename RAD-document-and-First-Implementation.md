@@ -35,7 +35,6 @@ Any operating system and any browser that owns internet connection are able to r
 **ii.Functional requirements**
 
 All systems that own a browser and internet connection have to run our system.
-
 ##
 
 **iii.Non functional requirements**
@@ -73,7 +72,6 @@ In our project, we use java and spring framework with MySQL database system.
 **h.Legal**
 
 Ownership and idea are specific for us except frameworks.
-
 ##
 
 **iv.System models**
