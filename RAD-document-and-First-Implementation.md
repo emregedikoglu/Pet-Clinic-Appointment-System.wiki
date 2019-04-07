@@ -38,9 +38,9 @@ d.Supportability
 e.Implementation
 
 f.Interface
-
+ The interface is working in all browsers and they are different for each user like vet and pet owner.
 g.Packaging
-
+ Our system is accessible via all browsers and all systems which have an internet connection.
 h.Legal
 
 4.System models
