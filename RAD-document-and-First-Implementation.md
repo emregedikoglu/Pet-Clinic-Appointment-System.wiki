@@ -17,6 +17,8 @@ Aim of this document is; delineate the Project which called as Pet Clinic Appoin
 **v.References**
 
 **vi.Overview**
+Appointment system applied in hospitals are applied in veterinary clinics. Users log in to the page and become a member. After the completion of the process of being able to make an appointment by selecting the appointment day and time system. Also the veterinarians can see the appointments waiting.
+
 
 **2.Current system**
 
@@ -99,3 +101,13 @@ Ownership and idea are specific for us except frameworks.
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/All%20Appointments.png)
 
 **4.Glossary**
+GLOSSARY
+Java: Programming language.
+Spring Framework: Web devolopment environment.
+Mysql: Database.
+Spring tool suit: The development of the Project IDE.
+Admin: User with access to all pages in the system.
+Pet Owner Users: Pet owners registered in the system.
+Vet users: Veterinarians registered in the system.
+
+
