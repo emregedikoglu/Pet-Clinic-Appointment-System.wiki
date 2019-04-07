@@ -8,7 +8,7 @@ The aim of this document is; delineate the Project which called a Pet Clinic App
 
 **ii. The scope of the system**
 
-We aim to ensure that pet owners to do not wait in pet clinics and can make appointments easily. On the other hand, we provide to see waiting appointments to vets. Our pet owners who want to make an appointment and our vets who want to see their appointments will benefit from the system. Our goal is to create a system that helps to establish more clear and comprehensive communication between vets and pet owners. We use Java programming language in our project. We are implementing our project using Spring Framework and MySQL. Spring framework will allow us to create a web project with mvc architecture using java language. There are three types of users: admin, pet owner and vet. Pet owner refers to the pet owner registered in the system. The pet owner can register directly to the system and at the end of this process becomes a registered user. Pet owners can enter the program with the password they create. The admin can access all pages in the system. The pet owner can select an active date and pet and make an appointment from the system. The pet owner can display a list of appointments that have been received. The veterinarian can display a list of all appointments registered in the system. Users can log out of the system.
+We aim to ensure those pet owners to do not wait in pet clinics and can make appointments easily. On the other hand, we provide to see waiting appointments for vets. Our pet owners who want to make an appointment and our vets who want to see their appointments will benefit from the system. Our goal is to create a system that helps to establish more clear and comprehensive communication between vets and pet owners. We use Java programming language in our project. We are implementing our project using the Spring Framework and MySQL. Spring framework will allow us to create a web project with MVC architecture using java language. There are three types of users: admin, pet owner and vet. Pet owner refers to the pet owner registered in the system. The pet owner can register directly to the system and at the end of this process becomes a registered user. Pet owners can enter the program with the password they create. The admin can access all pages in the system. The pet owner can select an active date and pet and make an appointment from the system. The pet owner can display a list of appointments that have been received. The veterinarian can display a list of all appointments registered in the system. Users can log out of the system.
 
 **iii. Objectives and success criteria of the project**
 
@@ -52,7 +52,7 @@ There is no problem in performance. Our minimum requirement is a standard comput
 
 **d.Supportability**
 
-Our system supports any browser and device with internet connection.
+Our system supports any browser and device with an internet connection.
 
 **e.Implementation**
 
@@ -104,12 +104,19 @@ Ownership and idea are specific for us except frameworks.
 
 **4.Glossary**
 
-Java: Programming language.
-Spring Framework: Web devolopment environment.
-Mysql: Database.
-Spring tool suite: The development of the Project IDE.
-Admin: User with access to all pages in the system.
-Pet Owner Users: Pet owners registered in the system.
-Vet users: Veterinarians registered in the system.
+Java: Programming language
+
+Spring Framework: Web devolopment environment
+
+Mysql: Database
+
+Spring tool suite: The development of the Project IDE
+
+Admin: User with access to all pages in the system
+
+Pet Owner Users: Pet owners registered in the system
+
+Vet users: Veterinarians registered in the system
+
 
 
