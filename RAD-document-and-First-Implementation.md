@@ -4,9 +4,9 @@
 
 **i. Purpose of the system**
 
-Aim of this document is; delineate the Project which called as Pet Clinic Appointment System. We do a site for pet owners who want to make an appointment with their pets and for vet who want to see their appointment.
+The aim of this document is; delineate the Project which called a Pet Clinic Appointment System. We do a site for pet owners who want to make an appointment with their pets and for the vet who wants to see their appointment.
 
-**ii. Scope of the system**
+**ii. The scope of the system**
 
 **iii. Objectives and success criteria of the project**
 
@@ -17,8 +17,8 @@ Aim of this document is; delineate the Project which called as Pet Clinic Appoin
 **v.References**
 
 **vi.Overview**
-Appointment system applied in hospitals are applied in veterinary clinics. Users log in to the page and become a member. After the completion of the process of being able to make an appointment by selecting the appointment day and time system. Also the veterinarians can see the appointments waiting.
 
+Appointment system applied in hospitals are applied in veterinary clinics. Users log in to the page and become a member. After the completion of the process of being able to make an appointment by selecting the appointment day and time system. Also, the veterinarians can see the appointments waiting.
 
 **2.Current system**
 
@@ -50,11 +50,11 @@ There is no problem in performance. Our minimum requirement is a standard comput
 
 **d.Supportability**
 
-Our system supports about any browser and device with internet connection.
+Our system supports any browser and device with internet connection.
 
 **e.Implementation**
 
-In our project we use java and spring framework with MySQL database system.
+In our project, we use java and spring framework with MySQL database system.
 
 **f.Interface**
 
@@ -101,11 +101,11 @@ Ownership and idea are specific for us except frameworks.
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/All%20Appointments.png)
 
 **4.Glossary**
-GLOSSARY
+
 Java: Programming language.
 Spring Framework: Web devolopment environment.
 Mysql: Database.
-Spring tool suit: The development of the Project IDE.
+Spring tool suite: The development of the Project IDE.
 Admin: User with access to all pages in the system.
 Pet Owner Users: Pet owners registered in the system.
 Vet users: Veterinarians registered in the system.
