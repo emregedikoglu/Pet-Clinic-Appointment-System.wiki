@@ -29,6 +29,7 @@ iii.Non functional requirements
 a.Usability
 
 b.Reliability
+
  Appointment system has own security system for users which does not allow access of other users information and other owners pets.
 
 c.Performance
@@ -38,10 +39,15 @@ d.Supportability
 e.Implementation
 
 f.Interface
+
  The interface is working in all browsers and they are different for each user like vet and pet owner.
+
 g.Packaging
+
  Our system is accessible via all browsers and all systems which have an internet connection.
+
 h.Legal
+Ownership and idea are specific for us except frameworks.
 
 4.System models
 
