@@ -78,6 +78,20 @@ Ownership and idea are specific for us except frameworks.
  
 **a.Scenarios**
 
+1.Owners or vets can register by specifying email and password.
+
+2.Owners or vets can be login when entered their email and password.
+
+3. When the registered pet owner pressed on the "Add Appointment" , System shows suitable dates for the appointment.
+
+4.Owner, selects the date of appointment and the pet of their own. After that , pressed "Appointment" button for the appointment.
+
+5.Owners can  see appointments after pressed on the "My Appointments" button.
+
+6.Vets can see all their appointments when the pressed "All Appointments" button.
+
+7.Vets or owners pressed "LogOut" button for exit the system.
+
 **b.Use case model**
 
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/Use%20Case%20Diagram%20Appointment%20System.jpg)
