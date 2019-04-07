@@ -74,8 +74,24 @@ Ownership and idea are specific for us except frameworks.
 
 **c.Object model**
 
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/UML%20CLASS%20DIAGRAM.jpg)
+
 **d.Dynamic model**
 
 **e.User interface—navigational paths and screen mock-ups**
+
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Login.png)
+
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Register.png)
+
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Home.png)
+
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/My%20Pets.png)
+
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Get%20Appointment.png)
+
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/My%20Appointments.png)
+
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/All%20Appointments.png)
 
 **5.Glossary**
