@@ -68,6 +68,10 @@ Ownership and idea are specific for us except frameworks.
 
 **b.Use case model**
 
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/Use%20Case%20Diagram%20Appointment%20System.jpg)
+
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/Use%20Case%20Diagram%20Profile%20Management.jpg)
+
 **c.Object model**
 
 **d.Dynamic model**
