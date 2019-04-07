@@ -98,19 +98,19 @@ Ownership and idea are specific for us except frameworks.
  
 ### a.Scenarios
 
-1.Owners or vets can register by specifying email and password.
+1.Pet owners or vets can register by specifying email and password.
 
-2.Owners or vets can be login when entered their email and password.
+2.Pet owners or vets can be login when entered their email and password.
 
-3. When the registered pet owner pressed on the "Add Appointment" , System shows suitable dates for the appointment.
+3.When the registered pet owner pressed on the "Get Appointment", system shows suitable dates for the appointment.
 
-4.Owner, selects the date of appointment and the pet of their own. After that , pressed "Appointment" button for the appointment.
+4.Pet owner, selects the date of appointment and the pet of their own. After that, pressed "Get Appointment" button for the appointment.
 
-5.Owners can  see appointments after pressed on the "My Appointments" button.
+5.Pet owners can see their appointments after pressed on the "My Appointments" button.
 
-6.Vets can see all their appointments when the pressed "All Appointments" button.
+6.Vets can see all appointments when the pressed "All Appointments" button.
 
-7.Vets or owners pressed "LogOut" button for exit the system.
+7.Vets or pet owners pressed "Log out" button for exit the system.
 
 ### b.Use case model
 
