@@ -3,7 +3,7 @@
 
 ## i. Purpose of the system
 
-The aim of this document is; delineate the Project which called a Pet Clinic Appointment System. We do a site for pet owners who want to make an appointment with their pets and for the vet who wants to see their appointment.
+The aim of this document is; delineate the project which called a Pet Clinic Appointment System. We do a site for pet owners who want to make an appointment with their pets and for the vet who wants to see their appointment.
 
 ## ii. The scope of the system
 
@@ -35,7 +35,7 @@ IDE: An integrated development environment (IDE) is a software suite that consol
 
 ## vi.Overview
 
-Appointment system applied in hospitals are applied in veterinary clinics. Users log in to the page and become a member. After the completion of the process of being able to make an appointment by selecting the appointment day and time system. Also, the veterinarians can see the appointments waiting.
+We will apply the appointment system for pet clinics. Users will log in to the page and become a member. Once the transaction is completed, they will be able to make an appointment by selecting the date and time of the appointment. In addition, vets will be able to see waiting appointments.
 
 # 2.Current system
 
@@ -165,13 +165,13 @@ Spring Framework: Web devolopment environment
 
 Mysql: Database
 
-Spring tool suite: The development of the Project IDE
+Spring Tool Suite: The development of the Project IDE
 
 Admin: User with access to all pages in the system
 
 Pet Owner Users: Pet owners registered in the system
 
-Vet users: Veterinarians registered in the system
+Vet Users: Veterinarians registered in the system
 
 
 
