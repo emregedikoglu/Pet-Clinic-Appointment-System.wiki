@@ -161,7 +161,7 @@ Java: Programming language
 
 Spring Framework: Web devolopment environment
 
-Mysql: Mysql is database
+Mysql: Database
 
 Spring tool suite: The development of the Project IDE
 
