@@ -139,6 +139,8 @@ Ownership and idea are specific for us except frameworks.
 
 ### d.Dynamic model
 
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/Dynamic%20Model.png)
+
 ### e.User interface—navigational paths and screen mock-ups
 
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Login.png)
