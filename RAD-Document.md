@@ -3,7 +3,7 @@
 
 ## i. Purpose of the system
 
-The aim of this document is; delineate the project which called a Pet Clinic Appointment System. We do a site for pet owners who want to make an appointment with their pets and for the vet who wants to see their appointment.
+The aim of this document is; delineate the project which called a Pet Clinic Appointment System. We do a site for pet owners who want to make an appointment with their pets and for  vet who wants to see their appointment.
 
 ## ii. The scope of the system
 
