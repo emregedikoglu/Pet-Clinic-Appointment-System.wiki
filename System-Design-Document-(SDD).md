@@ -5,21 +5,15 @@
 
 The aim of this document is; delineate the project which called a Pet Clinic Appointment System. We do a site for pet owners who want to make an appointment with their pets and for  vet who wants to see their appointment.
 
-## ii. The scope of the system
+## ii. Design goals
 
-We aim to ensure those pet owners to do not wait in pet clinics and can make appointments easily. On the other hand, we provide to see waiting appointments for vets. Our pet owners who want to make an appointment and our vets who want to see their appointments will benefit from the system. Our goal is to create a system that helps to establish more clear and comprehensive communication between vets and pet owners. We use Java programming language in our project. We are implementing our project using the Spring Framework and MySQL. Spring framework will allow us to create a web project with MVC architecture using java language. There are three types of users: admin, pet owner, and vet. Pet owner refers to the pet owner registered in the system. The pet owner can register directly to the system and at the end of this process becomes a registered user. Pet owners can enter the program with the password they create. The admin can access all pages in the system. The pet owner can select an active date and pet and make an appointment from the system. The pet owner can display a list of appointments that have been received. The veterinarian can display a list of all appointments registered in the system. Users can log out of the system.
-
-## iii. Objectives and success criteria of the project
-
- By creating a pet appointment system our objective is making a simple and user-friendly system that pet owners can add their pets and take appointments from vets and also vets can easily view all appointments with several clicks. Our success criteria is a fluently and fully functional appointment creator for pet-owners.
-
-## iv. Definitions, acronyms, and abbreviations
+## iii. Definitions, acronyms, and abbreviations
 
 MVC: Model View Controller is for making the understanding and looking basic and useful for the future.
 
 IDE: An integrated development environment (IDE) is a software suite that consolidates basic tools required to write and test software.
 
-## v.References
+## iv.References
 
 * [MySql](https://www.mysql.com/) 
 
@@ -33,7 +27,7 @@ IDE: An integrated development environment (IDE) is a software suite that consol
 
 * [Stack Overflow](https://stackoverflow.com/)
 
-## vi.Overview
+## v.Overview
 
 We will apply the appointment system for pet clinics. Users will log in to the page and become a member. Once the transaction is completed, they will be able to make an appointment by selecting the date and time of the appointment. In addition, vets will be able to see waiting appointments.
 
