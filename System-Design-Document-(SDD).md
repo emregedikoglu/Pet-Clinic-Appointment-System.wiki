@@ -52,8 +52,19 @@ We will apply the appointment system for pet clinics. Users will log in to the p
 ## iv.Persistent data management
  
 
+
 ## v.Access control and security
-## 4.Glossary
+
+
+
+## vi.Global software control
+
+
+
+## vii.Boundary conditions
+# 4.Subsystem services
+
+## Glossary
 
 Java: Programming language
 
