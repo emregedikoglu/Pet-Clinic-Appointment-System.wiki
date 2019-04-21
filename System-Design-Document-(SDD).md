@@ -35,7 +35,15 @@ We will apply the appointment system for pet clinics. Users will log in to the p
 
 # 2.Current software architecture
 
+##Introduction
 
+Pet Clinic Appointment Service is an open source project implementing  for vet appointment. It is designed to be served from the Database.
+
+##Philosophy
+
+Since PetClinicAppointmentService is an open source project and the software runs under an MIT license building bricks from bottom to top rely on open source software, tools, services, methodologies and techniques. We try to use open source standards as much as possible to the benefit of the open souce community and its members. 
+
+This page provides information about the server-side and client-side software stacks used and the various concepts, like for instance authentication or seccurity in general.
 
 # 3.Proposed software architecture
 
@@ -105,6 +113,7 @@ User can reach register and exit in use case diagram boundary profile management
 * Owner user can reach add an appointment, view appointments to x-user, view pets, add a pet, delete pet, and update pet in use case diagram boundary pet clinic appointment system.
 
 # 4.Subsystem services
+
 
 ## Glossary
 
