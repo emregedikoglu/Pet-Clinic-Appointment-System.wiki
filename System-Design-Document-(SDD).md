@@ -68,6 +68,10 @@ The Apache Server in the Spring Framework is used to serve HTTP Requests over th
 
 In our project, we used Spring Security which is fully compatible with the Spring Framework. A user agent makes a source origin HTTP request when it requests a resource from a different domain, protocol, or port than the source of the current document.
 
+## iv. Authentication
+
+Authentication is performed using jdbcAuthentication. ... /register and ... /login, when successfully validated, returns an authentication object that must provide each http request in the authorization section of the header.
+
 Passwords are summarized and compared using the well known and widely accepted bcrypt library.
 
 # 3. Proposed software architecture
@@ -129,7 +133,7 @@ central control instance, but
 
 • The services use asynchronous callbacks to communicate with each other.
 
-* Concurrent control
+• Concurrent control
 
 • Service Manager
 
@@ -145,7 +149,7 @@ within the system.
 
 The MVC service manager uses asynchronous callbacks for interprocess communication.
 
-* Internal control 
+• Internal control 
 
 • Callbacks Between Subsystems
 
