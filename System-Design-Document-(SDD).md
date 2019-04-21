@@ -15,7 +15,7 @@ MVC: Model View Controller is for making the understanding and looking basic and
 
 IDE: An integrated development environment (IDE) is a software suite that consolidates the basic tools required to write and test software.
 
-## iv.References
+## iv. References
 
 * [MySql](https://www.mysql.com/) 
 
@@ -29,11 +29,11 @@ IDE: An integrated development environment (IDE) is a software suite that consol
 
 * [Stack Overflow](https://stackoverflow.com/)
 
-## v.Overview
+## v. Overview
 
 We will apply the appointment system for pet clinics. Users will log in to the page and become a member. Once the transaction is completed, they will be able to make an appointment by selecting the date and time of the appointment. In addition, vets will be able to see waiting appointments.
 
-# 2.Current software architecture
+# 2. Current software architecture
 
 ## Introduction
 
@@ -56,27 +56,30 @@ We also use data access methods using JPA Hibernate and use MySQL database. Inte
 The multilingual feature is supported by translations and services made through the database and appropriate backend services. Local settlements support the well established Java libraries.
 
 ## The Backend
-## i.Database Server
+## i. Database Server
 
 Since the appointment system like Pet Clinical Appointment System is a data-centric application, we have decided to use a relational database at the back. MySQL is used as a permanent storage on the back side. It is widely used in open source software field. It's been around for a while and it's stable and reliable.
 
-# 3.Proposed software architecture
+## ii. Web Server
 
-## i.Overview
+The Apache Server in the Spring Framework is used to serve HTTP Requests over the network (Internet). Served paths include the server version to allow customers / users to seamlessly switch between versions, allowing different versions of the server to run at the same time.
+
+# 3. Proposed software architecture
+
+## i. Overview
 
 Any operating system and any browser that owns internet connection are able to run the system.
 
-## ii.Subsystem decomposition
+## ii. Subsystem decomposition
 
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/ComponentDiagram.jpg)
 
-## iii.Hardware/software mapping
+## iii. Hardware/software mapping
  
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/Deployment_Diagram.jpg)
 
-## iv.Persistent data management
+## iv. Persistent data management
 
- 
 Defining permanent objects:
 The veterinary appointment system deals with two sets of objects that must be stored. Includes first set objects
 Veterinary appointment system organization subsystems created and accessed by
@@ -103,15 +106,15 @@ it provides an abstract interface that provides both a flat file and a relationa
 
 
 
-## v.Access control and security
+## v. Access control and security
 
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/Access_Matrix.jpg)
 
-## vi.Global software control
+## vi. Global software control
 
 
 
-## vii.Boundary conditions
+## vii. Boundary conditions
 Identifying Boundary Conditions
 During this activity administrator use cases.
 Appointment pet clinic system, the life of the persistent objects time-consuming.
@@ -127,7 +130,7 @@ User can reach register and exit in use case diagram boundary profile management
 * Vet user can reach the view of all appointments in use case diagram boundary pet clinic appointment system.
 * Owner user can reach add an appointment, view appointments to x-user, view pets, add a pet, delete pet, and update pet in use case diagram boundary pet clinic appointment system.
 
-# 4.Subsystem services
+# 4. Subsystem services
 
 A subsystem is a service provider that performs one function or many functions but does nothing until it is requested. As Pet Appointment system has multiple subsystems they all have their own tasks. The view is the part for user's interfaces. Each user has their unique home pages and their accessibility of data and functions are also unique. Each function extends to its own controller subsystem to execute its task. Also, controllers extend to another subsystem model to make the progress fluent. The model extends to the Data Access Object to use the database tasks. None of them can be done without subsystems.
 
