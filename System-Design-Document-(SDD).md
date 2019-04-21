@@ -7,6 +7,8 @@ The aim of this document is; delineate the project which called a Pet Clinic App
 
 ## ii. Design goals
 
+In our project, our goals is design a appointment System who wants to easier take a appointment for pets. We will use .com domain and we will take one admin who controls our system regularly so our system be low cost system. Admin must be check system regularly and fix if there is a problem in our system for example unexpected crashes and interruptions. We will add our codes in our Github page and we will prepare the documentation for who wants to understand our system.
+
 ## iii. Definitions, acronyms, and abbreviations
 
 MVC: Model View Controller is for making the understanding and looking basic and useful for the future.
