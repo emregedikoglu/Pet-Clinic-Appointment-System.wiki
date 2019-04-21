@@ -7,4 +7,4 @@ Welcome to the Cankaya-Software-Surfers's Pet Clinic Appointment System Project 
 
 * [RAD](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/wiki/RAD-Document)
 
-* [RAD](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/wiki/RAD-document-and-First-Implementation)
+* [SDD](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/wiki/System-Design-Document-(SDD))
