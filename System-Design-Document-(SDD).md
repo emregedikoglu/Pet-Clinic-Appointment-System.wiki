@@ -41,7 +41,7 @@ We will apply the appointment system for pet clinics. Users will log in to the p
 
 ## i.Overview
 
-
+Any operating system and any browser that owns internet connection are able to run the system.
 
 ## ii.Subsystem decomposition
 
