@@ -37,13 +37,23 @@ We will apply the appointment system for pet clinics. Users will log in to the p
 
 ## Introduction
 
-Pet Clinic Appointment Service is an open source project implementing for a vet appointment. It is designed to be served from the Database.
+Pet Clinic Appointment System is an open source project implementing for a pet appointment. It is designed to be served from the Database.
 
 ## Philosophy
 
-Since PetClinicAppointmentService is an open source project and the software runs under an MIT license building bricks from bottom to top rely on open source software, tools, services, methodologies, and techniques. We try to use open source standards as much as possible to the benefit of the open source community and its members. 
+Since Pet Clinic Appointment System is an open source project and the software runs under a Java license building bricks from bottom to top rely on open source software, tools, services, methodologies, and techniques. We try to use open source standards as much as possible to the benefit of the open source community and its members. 
 
 This page provides information about the server-side and client-side software stacks used and the various concepts, like for instance authentication or security in general.
+
+## Overview
+
+The general architecture of the Pet Clinic Appointment System monitors a client-server approach. Backend provides service through Java and Spring Framework. The frontend (client) is based on HTML5, CSS3 and Javascript using JSP.
+
+The decision to use the Spring Framework on the server is well thought out and selected to use Java on the server side.
+
+We also use data access methods using JPA Hibernate and use MySQL database. Integrating MySQL into the Spring Framework is easy with JPA Hibernate.
+
+The multilingual feature is supported by translations and services made through the database and appropriate backend services. Local settlements support the well established Java libraries.
 
 # 3.Proposed software architecture
 
