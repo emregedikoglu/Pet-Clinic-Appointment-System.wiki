@@ -64,6 +64,12 @@ Since the appointment system like Pet Clinical Appointment System is a data-cent
 
 The Apache Server in the Spring Framework is used to serve HTTP Requests over the network (Internet). Served paths include the server version to allow customers / users to seamlessly switch between versions, allowing different versions of the server to run at the same time.
 
+## iii. Security
+
+In our project, we used Spring Security which is fully compatible with the Spring Framework. A user agent makes a source origin HTTP request when it requests a resource from a different domain, protocol, or port than the source of the current document.
+
+Passwords are summarized and compared using the well known and widely accepted bcrypt library.
+
 # 3. Proposed software architecture
 
 ## i. Overview
