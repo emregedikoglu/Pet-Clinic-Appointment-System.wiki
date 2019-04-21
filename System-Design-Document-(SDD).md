@@ -114,6 +114,7 @@ User can reach register and exit in use case diagram boundary profile management
 
 # 4.Subsystem services
 
+A subsystem is a service provider that performs one function or many functions, but does nothing until it is requested. As Pet Appointment system has multiple subsystems they all have their own tasks. The view is the part for user's interfaces. Each user has their unique home pages and their accessibility of data and functions are also unique. Each function extends to its own controller subsystem to execute its task. Also, controllers extend to another subsystem model to make the progress fluent. The model extends to the Data Access Object to use the data base tasks. None of them can be done without subsystems.
 
 ## Glossary
 
