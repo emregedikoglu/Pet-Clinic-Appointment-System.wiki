@@ -49,7 +49,7 @@ Any operating system and any browser that owns internet connection are able to r
 
 ## iii.Hardware/software mapping
  
-
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/Deployment_Diagram.jpg)
 
 ## iv.Persistent data management
 
@@ -82,7 +82,7 @@ It provides an abstract interface that provides both a flat file and a relationa
 
 ## v.Access control and security
 
-
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/Access_Matrix.jpg)
 
 ## vi.Global software control
 
