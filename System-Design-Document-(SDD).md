@@ -53,27 +53,28 @@ We will apply the appointment system for pet clinics. Users will log in to the p
 
 ## iv.Persistent data management
 
- Identifying persistent objects:
-ARENA deals with two sets of objects that need to be stored. Includes first set objects
+ 
+Defining permanent objects:
+The veterinary appointment system deals with two sets of objects that must be stored. Includes first set objects
 Veterinary appointment system organization subsystems created and accessed by
 the first set of objects is well defined and will not change much over its lifetime.
-ARENA. The second set of objects is specific to each case and is defined by the system.
- So we decided to manage the first set of persistent objects with ArenaStorage
-ARENA's subsystem and system allows developers to decide how to manage their system state.
+ The second set of objects is specific to each case and is defined by the system.
+ Therefore, we decided to manage the first set of permanent objects with the veterinary appointment system Storage.
+It allows the veterinary appointment system's subsystem and system developers to decide how to manage the system state within.
  The persistent objects of each system are then accessed
 We will design the interface using the JSP interface.
 
-A storage technology:
-System design security is a permanent storage technology that allows us to deal with storage problems.
-For management management related issues such as concurrency control and deadlock security.
-password generation, management management system allows simultaneous querying and processing
+Choosing a storage strategy:
+Choosing a permanent storage strategy during system design allows us to deal with storage problems.
+For issues related to storage management such as concurrency control and crash recovery.
+for example, many database management systems allow simultaneous querying and operation
 mechanisms of data integrity.
-Our highest priority design target in ARENA is to minimize operating costs, so we first
-think flat devices for storage. Such a system can be installed
-management management system to configure or redirect. There are dozens of users and more than one veterinarian in our system.
-We can change both targets, let's choose a mixed target. Storage subsystem
-A flat file. Both relational. ArenaOperator can not change the technology options, the runtime, but permanent system before the files can be connected by moving back and can be set back. This will increase ARENA's cost of development, but more flexibility to ArenaOperator. For tools indicating development risks, the first prototype ARENA will use only flat files. A second prototype database is independent API users.
-Veterinary appointment system developers and system security issues will be discussed separately.
+Our highest priority design goal in the veterinary appointment system is to minimize operating costs, so we first
+use flat files for storage. Because such a system can be easily installed
+database management system to configure or manage. There are dozens of users and more than one veterinarian in our system.
+We choose a mixed strategy to fulfill both goals. Storage subsystem
+It provides an abstract interface that provides both a flat file and a relational database. The veterinary appointment system operator cannot change strategies in the field of runtime, but during the reconstruction of the system the permanent objects can convert from plain files to the database and return. This will increase the cost of developing the veterinary appointment system, but more flexibility to the veterinarian appointment system Operator. To reduce the risk of development, the first prototype veteiner appointment site will use only plain files. Veterinary appointment system developers and system storage issues will be discussed separately.
+
 
 
 
