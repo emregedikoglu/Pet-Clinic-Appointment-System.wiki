@@ -63,6 +63,20 @@ ARENA's subsystem and system allows developers to decide how to manage their sys
  The persistent objects of each system are then accessed
 We will design the interface using the JSP interface.
 
+A storage technology:
+System design security is a permanent storage technology that allows us to deal with storage problems.
+For management management related issues such as concurrency control and deadlock security.
+password generation, management management system allows simultaneous querying and processing
+mechanisms of data integrity.
+Our highest priority design target in ARENA is to minimize operating costs, so we first
+think flat devices for storage. Such a system can be installed
+management management system to configure or redirect. There are dozens of users and more than one veterinarian in our system.
+We can change both targets, let's choose a mixed target. Storage subsystem
+A flat file. Both relational. ArenaOperator can not change the technology options, the runtime, but permanent system before the files can be connected by moving back and can be set back. This will increase ARENA's cost of development, but more flexibility to ArenaOperator. For tools indicating development risks, the first prototype ARENA will use only flat files. A second prototype database is independent API users.
+Veterinary appointment system developers and system security issues will be discussed separately.
+
+
+
 
 
 ## v.Access control and security
