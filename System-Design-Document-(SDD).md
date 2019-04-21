@@ -74,6 +74,11 @@ Authentication is performed using jdbcAuthentication. ... /register and ... /log
 
 Passwords are summarized and compared using the well known and widely accepted bcrypt library.
 
+## The Frontend
+## Frontend Development Technology
+
+Website development is based on JSP. JSP allows the development of web pages with java using HTML5, CSS3 and Javascript. It is believed to have a less steep learning curve and less complexity.
+
 # 3. Proposed software architecture
 
 ## i. Overview
