@@ -66,7 +66,7 @@ We will design the interface using the JSP interface.
 
 Choosing a storage strategy:
 Choosing a permanent storage strategy during system design allows us to deal with storage problems.
-For issues related to storage management such as concurrency control and crash recovery.
+For issues related to storage management such as concurrency control and crash recovery
 for example, many database management systems allow simultaneous querying and operation
 mechanisms of data integrity.
 Our highest priority design goal in the Pet Appointment System is to minimize operating costs, so we first
