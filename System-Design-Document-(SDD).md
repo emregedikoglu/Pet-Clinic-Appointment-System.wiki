@@ -89,6 +89,9 @@ It provides an abstract interface that provides both a flat file and a relationa
 
 
 ## vii.Boundary conditions
+Identifying Boundary Conditions
+During this activity.
+administrator use cases.Appointment pet clinic system, the life of the persistent objects time-consuming.
 # 4.Subsystem services
 
 ## Glossary
