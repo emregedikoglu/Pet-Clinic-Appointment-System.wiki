@@ -90,15 +90,17 @@ It provides an abstract interface that provides both a flat file and a relationa
 
 ## vii.Boundary conditions
 Identifying Boundary Conditions
-During this activity.
-administrator use cases.Appointment pet clinic system, the life of the persistent objects time-consuming.
+During this activity administrator use cases.
+Appointment pet clinic system, the life of the persistent objects time-consuming.
 
 Use case boundry:
 Admin is reaching login, register and exit in use case diagram boundry profile management.
+
 Registered user is reaching login and exit in use case diagram boundry profile management.
+
 User is reaching  register and exit in use case diagram boundry profile management.
 
-*Admin is reaching everyting(all use case) in use case diagram boundry pet clinic appointment system.
+* Admin is reaching everyting(all use case) in use case diagram boundry pet clinic appointment system.
 * Vet user is reaching view all  appointments in use case diagram boundry pet clinic appointment system.
 * Owner user is reaching add appoitment, view appointments to x-user, view pets, add pet, delete pet, and update pet in use case diagram boundry pet clinic appointment system.
 
