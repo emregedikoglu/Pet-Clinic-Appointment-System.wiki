@@ -7,7 +7,7 @@ The aim of this document is; delineate the project which called a Pet Clinic App
 
 ## ii. Design goals
 
-In our project, our goals are to design an appointment System who wants to easier take an appointment for pets. We will use the .com domain and we will take one admin who controls our system regularly so our system is a low-cost system. Admin must be check system regularly and fix if there is a problem in our system, for example, unexpected crashes and interruptions. We will add our codes in our Github page and we will prepare the documentation for who wants to understand our system.
+In our project, our goals are to design an appointment system who wants to easier take an appointment for pets. We will use the .com domain and we will take one admin who controls our system regularly so our system is a low-cost system. Admin must be check system regularly and fix if there is a problem in our system for example, unexpected crashes and interruptions. We will add our codes in our Github page and we will prepare the documentation for who wants to understand our system.
 
 ## iii. Definitions, acronyms, and abbreviations
 
@@ -62,7 +62,7 @@ the first set of objects is well defined and will not change much over its lifet
  Therefore, we decided to manage the first set of permanent objects with the veterinary appointment system Storage.
 It allows the veterinary appointment system's subsystem and system developers to decide how to manage the system state within.
  The persistent objects of each system are then accessed
-We will design the interface using the JSP interface.
+we will design the interface using the JSP interface.
 
 Choosing a storage strategy:
 Choosing a permanent storage strategy during system design allows us to deal with storage problems.
@@ -73,7 +73,7 @@ Our highest priority design goal in the Pet Appointment System is to minimize op
 use flat files for storage. Because such a system can be easily installed
 database management system to configure or manage. There are dozens of users and more than one veterinarian in our system.
 We choose a mixed strategy to fulfill both goals. Storage subsystem
-It provides an abstract interface that provides both a flat file and a relational database. The Pet Appointment System operator cannot change strategies in the field of runtime, but during the reconstruction of the system, the permanent objects can convert from plain files to the database and return. This will increase the cost of developing the Pet Appointment System, but more flexibility to the Pet Appointment System Operator. To reduce the risk of development, the first prototype Pet Appointment site will use only plain files. Pet Appointment System developers and system storage issues will be discussed separately.
+it provides an abstract interface that provides both a flat file and a relational database. The Pet Appointment System operator cannot change strategies in the field of runtime, but during the reconstruction of the system, the permanent objects can convert from plain files to the database and return. This will increase the cost of developing the Pet Appointment System, but more flexibility to the Pet Appointment System Operator. To reduce the risk of development, the first prototype Pet Appointment site will use only plain files. Pet Appointment System developers and system storage issues will be discussed separately.
 
 
 
