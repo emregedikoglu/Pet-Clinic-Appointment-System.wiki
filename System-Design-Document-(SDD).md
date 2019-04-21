@@ -118,7 +118,32 @@ it provides an abstract interface that provides both a flat file and a relationa
 
 ## vi. Global software control
 
-
+External control flow (between subsystems)
+• Control flow is distributed within the MVC system. This means that there is no
+central control instance, but
+• each service has its own control flow.
+• There is a dispatcher (”Service Manager”) coordinating communication between processes needs and abilities between single services.
+• The services use asynchronous callbacks to communicate with each other.
+* Concurrent control
+• Service Manager
+The MVC service manager handles communication between single services abilities and needs of the services. Failure of one service must not affect the service
+manager and the other services.
+• Multithreading
+The service manager uses threads so that a large number of services is able to use the
+service manager simultaneously. The service manager also handles asynchronous events
+within the system.
+• Callbacks Between Subsystems
+The MVC service manager uses asynchronous callbacks for interprocess communication.
+* Internal control 
+• Callbacks Between Subsystems
+Like the MVC service manager, the services use asynchronous callbacks for interprocess communication. Every single service uses internal methods to notify the other
+subsystems of its own status, its needs, and abilities.
+• Avoiding Deadlocks
+Callbacks must not block the caller. So only status information is updated in the callee.
+All other internal work within a single service must be done by other worker threads.
+• Worker Threads for Each Service
+Each service has its own thread for communication, which communicates with the service
+manager and other services.
 
 ## vii. Boundary conditions
 Identifying Boundary Conditions
