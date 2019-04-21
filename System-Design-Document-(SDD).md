@@ -7,7 +7,7 @@ The aim of this document is; delineate the project which called a Pet Clinic App
 
 ## ii. Design goals
 
-In our project, our goals are to design an appointment system who wants to easier take an appointment for pets. We will use the .com domain and we will take one admin who controls our system regularly so our system is a low-cost system. Admin must be check system regularly and fix if there is a problem in our system for example, unexpected crashes and interruptions. We will add our codes in our Github page and we will prepare the documentation for who wants to understand our system.
+In our project, our goals are to design an appointment system who wants to easier take an appointment for pets. We will use the .com domain and we will take one admin who controls our system regularly so our system is a low-cost system. Admin must be check system regularly and fix if there is a problem in our system, for example, unexpected crashes and interruptions. We will add our codes in our Github page and we will prepare the documentation for who wants to understand our system.
 
 ## iii. Definitions, acronyms, and abbreviations
 
@@ -37,13 +37,13 @@ We will apply the appointment system for pet clinics. Users will log in to the p
 
 ## Introduction
 
-Pet Clinic Appointment Service is an open source project implementing  for vet appointment. It is designed to be served from the Database.
+Pet Clinic Appointment Service is an open source project implementing for a vet appointment. It is designed to be served from the Database.
 
 ## Philosophy
 
-Since PetClinicAppointmentService is an open source project and the software runs under an MIT license building bricks from bottom to top rely on open source software, tools, services, methodologies and techniques. We try to use open source standards as much as possible to the benefit of the open souce community and its members. 
+Since PetClinicAppointmentService is an open source project and the software runs under an MIT license building bricks from bottom to top rely on open source software, tools, services, methodologies, and techniques. We try to use open source standards as much as possible to the benefit of the open source community and its members. 
 
-This page provides information about the server-side and client-side software stacks used and the various concepts, like for instance authentication or seccurity in general.
+This page provides information about the server-side and client-side software stacks used and the various concepts, like for instance authentication or security in general.
 
 # 3.Proposed software architecture
 
@@ -114,7 +114,7 @@ User can reach register and exit in use case diagram boundary profile management
 
 # 4.Subsystem services
 
-A subsystem is a service provider that performs one function or many functions, but does nothing until it is requested. As Pet Appointment system has multiple subsystems they all have their own tasks. The view is the part for user's interfaces. Each user has their unique home pages and their accessibility of data and functions are also unique. Each function extends to its own controller subsystem to execute its task. Also, controllers extend to another subsystem model to make the progress fluent. The model extends to the Data Access Object to use the data base tasks. None of them can be done without subsystems.
+A subsystem is a service provider that performs one function or many functions but does nothing until it is requested. As Pet Appointment system has multiple subsystems they all have their own tasks. The view is the part for user's interfaces. Each user has their unique home pages and their accessibility of data and functions are also unique. Each function extends to its own controller subsystem to execute its task. Also, controllers extend to another subsystem model to make the progress fluent. The model extends to the Data Access Object to use the database tasks. None of them can be done without subsystems.
 
 ## Glossary
 
