@@ -35,11 +35,11 @@ We will apply the appointment system for pet clinics. Users will log in to the p
 
 # 2.Current software architecture
 
-##Introduction
+## Introduction
 
 Pet Clinic Appointment Service is an open source project implementing  for vet appointment. It is designed to be served from the Database.
 
-##Philosophy
+## Philosophy
 
 Since PetClinicAppointmentService is an open source project and the software runs under an MIT license building bricks from bottom to top rely on open source software, tools, services, methodologies and techniques. We try to use open source standards as much as possible to the benefit of the open souce community and its members. 
 
