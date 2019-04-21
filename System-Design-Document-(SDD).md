@@ -45,7 +45,7 @@ Any operating system and any browser that owns internet connection are able to r
 
 ## ii.Subsystem decomposition
 
-
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/ComponentDiagram.jpg)
 
 ## iii.Hardware/software mapping
  
