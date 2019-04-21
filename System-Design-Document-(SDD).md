@@ -52,7 +52,17 @@ We will apply the appointment system for pet clinics. Users will log in to the p
 
 
 ## iv.Persistent data management
- 
+
+ Identifying persistent objects:
+ARENA deals with two sets of objects that need to be stored. Includes first set objects
+Veterinary appointment system organization subsystems created and accessed by
+the first set of objects is well defined and will not change much over its lifetime.
+ARENA. The second set of objects is specific to each case and is defined by the system.
+ So we decided to manage the first set of persistent objects with ArenaStorage
+ARENA's subsystem and system allows developers to decide how to manage their system state.
+ The persistent objects of each system are then accessed
+We will design the interface using the JSP interface.
+
 
 
 ## v.Access control and security
