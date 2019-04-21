@@ -55,6 +55,11 @@ We also use data access methods using JPA Hibernate and use MySQL database. Inte
 
 The multilingual feature is supported by translations and services made through the database and appropriate backend services. Local settlements support the well established Java libraries.
 
+## The Backend
+## Database Server
+
+Since the appointment system like Pet Clinical Appointment System is a data-centric application, we have decided to use a relational database at the back. MySQL is used as a permanent storage on the back side. It is widely used in open source software field. It's been around for a while and it's stable and reliable.
+
 # 3.Proposed software architecture
 
 ## i.Overview
