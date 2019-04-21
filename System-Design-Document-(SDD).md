@@ -69,11 +69,11 @@ Choosing a permanent storage strategy during system design allows us to deal wit
 For issues related to storage management such as concurrency control and crash recovery.
 for example, many database management systems allow simultaneous querying and operation
 mechanisms of data integrity.
-Our highest priority design goal in the veterinary appointment system is to minimize operating costs, so we first
+Our highest priority design goal in the Pet Appointment System is to minimize operating costs, so we first
 use flat files for storage. Because such a system can be easily installed
 database management system to configure or manage. There are dozens of users and more than one veterinarian in our system.
 We choose a mixed strategy to fulfill both goals. Storage subsystem
-It provides an abstract interface that provides both a flat file and a relational database. The veterinary appointment system operator cannot change strategies in the field of runtime, but during the reconstruction of the system the permanent objects can convert from plain files to the database and return. This will increase the cost of developing the veterinary appointment system, but more flexibility to the veterinarian appointment system Operator. To reduce the risk of development, the first prototype veteiner appointment site will use only plain files. Veterinary appointment system developers and system storage issues will be discussed separately.
+It provides an abstract interface that provides both a flat file and a relational database. The Pet Appointment System operator cannot change strategies in the field of runtime, but during the reconstruction of the system the permanent objects can convert from plain files to the database and return. This will increase the cost of developing the Pet Appointment System, but more flexibility to the Pet Appointment System Operator. To reduce the risk of development, the first prototype Pet Appointment site will use only plain files. Pet Appointment System developers and system storage issues will be discussed separately.
 
 
 
