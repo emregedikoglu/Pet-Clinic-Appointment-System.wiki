@@ -47,7 +47,7 @@ This page provides information about the server-side and client-side software st
 
 ## Overview
 
-The general architecture of the Pet Clinic Appointment System monitors a client-server approach. Backend provides service through Java and Spring Framework. The frontend (client) is based on HTML5, CSS3 and Javascript using JSP.
+The general architecture of the Pet Clinic Appointment System monitors a client-server approach. The backend provides service through Java and Spring Framework. The frontend (client) is based on HTML5, CSS3, and Javascript using JSP.
 
 The decision to use the Spring Framework on the server is well thought out and selected to use Java on the server side.
 
@@ -58,11 +58,11 @@ The multilingual feature is supported by translations and services made through 
 ## The Backend
 ## i. Database Server
 
-Since the appointment system like Pet Clinical Appointment System is a data-centric application, we have decided to use a relational database at the back. MySQL is used as a permanent storage on the back side. It is widely used in open source software field. It's been around for a while and it's stable and reliable.
+Since the appointment system like Pet Clinical Appointment System is a data-centric application, we have decided to use a relational database at the back. MySQL is used as permanent storage on the back side. It is widely used in the open source software field. It's been around for a while and it's stable and reliable.
 
 ## ii. Web Server
 
-The Apache Server in the Spring Framework is used to serve HTTP Requests over the network (Internet). Served paths include the server version to allow customers / users to seamlessly switch between versions, allowing different versions of the server to run at the same time.
+The Apache Server in the Spring Framework is used to serve HTTP Requests over the network (Internet). Served paths include the server version to allow customers/users to seamlessly switch between versions, allowing different versions of the server to run at the same time.
 
 ## iii. Security
 
@@ -119,29 +119,45 @@ it provides an abstract interface that provides both a flat file and a relationa
 ## vi. Global software control
 
 External control flow (between subsystems)
+
 • Control flow is distributed within the MVC system. This means that there is no
 central control instance, but
+
 • each service has its own control flow.
+
 • There is a dispatcher (”Service Manager”) coordinating communication between processes needs and abilities between single services.
+
 • The services use asynchronous callbacks to communicate with each other.
+
 * Concurrent control
+
 • Service Manager
-The MVC service manager handles communication between single services abilities and needs of the services. Failure of one service must not affect the service
-manager and the other services.
+
+The MVC service manager handles communication between single services abilities and needs of the services. Failure of one service must not affect the service manager and the other services.
+
 • Multithreading
+
 The service manager uses threads so that a large number of services is able to use the
 service manager simultaneously. The service manager also handles asynchronous events
 within the system.
-• Callbacks Between Subsystems
+
+• Callbacks Between Subsystems 
+
 The MVC service manager uses asynchronous callbacks for interprocess communication.
+
 * Internal control 
+
 • Callbacks Between Subsystems
-Like the MVC service manager, the services use asynchronous callbacks for interprocess communication. Every single service uses internal methods to notify the other
-subsystems of its own status, its needs, and abilities.
+
+Like the MVC service manager, the services use asynchronous callbacks for interprocess communication. Every single service uses internal methods to notify the other subsystems of its own status, its needs, and abilities.
+
 • Avoiding Deadlocks
+
 Callbacks must not block the caller. So only status information is updated in the callee.
 All other internal work within a single service must be done by other worker threads.
+
 • Worker Threads for Each Service
+
 Each service has its own thread for communication, which communicates with the service
 manager and other services.
 
