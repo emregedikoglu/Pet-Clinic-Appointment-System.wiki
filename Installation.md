@@ -54,3 +54,4 @@ In the [Github](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System) 
 
 -> Download zip
 
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Step1.jpg)
