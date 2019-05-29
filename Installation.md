@@ -8,10 +8,10 @@
 
 Java is a high-level programming language.
 
-### * Spring Framework
+* ###  Spring Framework
 
 The Spring Framework is a Java platform that provides comprehensive infrastructure support for developing Java applications. 
 
-### * MySQL DBMS
+* ###  MySQL DBMS
 
 MySQL DBMS is an open-source relational database management system.
