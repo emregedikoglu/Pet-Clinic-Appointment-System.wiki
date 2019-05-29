@@ -69,3 +69,5 @@ Download spring tool suite then, steps are
 -> Press Finish
 
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/step2.jpg)
+
+-> After connecting the SQL DBMS system is ready to use
