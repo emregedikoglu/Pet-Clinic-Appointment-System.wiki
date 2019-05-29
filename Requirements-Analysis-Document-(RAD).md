@@ -140,7 +140,6 @@ Ownership and idea are specific for us except frameworks.
 ### d.Dynamic model
 ### State Chart:
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/Dynamic%20Model.png)
-
 ### Get Appointment For User Sequence Diagram:
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/UserSequenceDiagram.jpeg)
 
