@@ -55,3 +55,17 @@ In the [Github](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System) 
 -> Download zip
 
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Step1.jpg)
+
+Download spring tool suite then, steps are
+
+-> File
+
+-> Import
+
+-> Select Existing Maven Projects
+
+-> Select source directory 
+
+-> Press Finish
+
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/step2.jpg)
