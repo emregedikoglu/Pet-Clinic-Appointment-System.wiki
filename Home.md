@@ -21,6 +21,6 @@ Cankaya University CENG396 Software Engineering Spring Semester
 
 * [SDD](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/wiki/System-Design-Document-(SDD))
 
-* [Installation](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/wiki/User-Manuel)
+* [Installation]()
 
-* [User Manual]()
+* [User Manual](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/wiki/User-Manuel)
