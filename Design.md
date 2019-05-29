@@ -74,7 +74,7 @@ The all appointments page is the page where vet users view all appointments in t
 3. User can select an available appointment date from a drop down text field
 4. After selecting date, user have to press create button to save and reserve that date for appointment
 5. Also pet owners are able to see their appointments by the see appointments button
-###  Viewing Appointments By veterinary:
+###  Viewing Appointments By Veterinary:
 1. Requires to log in as user type vet
 2. Vet's homepage contains a view appointments button
 3. By pressing view appointments button, vets are able to see all appointments which pet owners reserve
