@@ -18,28 +18,28 @@ MySQL DBMS is an open-source relational database management system.
 
 ## The Distribution Of Tasks
 
-### Emre Gedikoglu
+### Emre Gedikoğlu
 
 * Appointment database table
 * Register page and SQL connections of the page
 * Pet adding page and SQL connections of the page
 * Add new appointment and SQL connections of the page
 
-### Batuhan Hasanoglu
+### Batuhan Hasanoğlu
 
 * User and user role database table
 * Edit pet page and SQL connections of the page
 * Date database table
 * List appointments page and SQL connections of the page
 
-### Berkcan Celik
+### Berkcan Çelik
 
 * Login page and SQL connections of the page
 * Delete pet and SQL connections of the page
 * Appointment improvement
 * List appointment improvements
 
-### Damla Yildirim
+### Damla Yıldırım
 
 * Pet database table
 * List pets page and SQL connections of the page
