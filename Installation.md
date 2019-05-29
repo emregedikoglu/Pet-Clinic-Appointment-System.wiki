@@ -49,5 +49,8 @@ MySQL DBMS is an open-source relational database management system.
 ## Installation Guide
 
 In the [Github](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System) page. To download the source code steps are;
+
 -> Clone or download
+
 -> Download zip
+
