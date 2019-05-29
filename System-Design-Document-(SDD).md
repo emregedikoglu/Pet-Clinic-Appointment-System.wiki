@@ -60,6 +60,9 @@ The multilingual feature is supported by translations and services made through 
 
 Since the appointment system like Pet Clinical Appointment System is a data-centric application, we have decided to use a relational database at the back. MySQL is used as permanent storage on the back side. It is widely used in the open source software field. It's been around for a while and it's stable and reliable.
 
+## Database Diagram:
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/DataBaseDiagram.jpg)
+
 ## ii. Web server
 
 The Apache Server in the Spring Framework is used to serve HTTP Requests over the network (Internet). Served paths include the server version to allow customers/users to seamlessly switch between versions, allowing different versions of the server to run at the same time.
@@ -75,6 +78,7 @@ Authentication is performed using jdbcAuthentication. ... /register and ... /log
 Passwords are summarized and compared using the well known and widely accepted bcrypt library.
 
 ## The Frontend
+
 ## i. Frontend development technology
 
 Website development is based on JSP. JSP allows the development of web pages with java using HTML5, CSS3 and Javascript. It is believed to have a less steep learning curve and less complexity.
