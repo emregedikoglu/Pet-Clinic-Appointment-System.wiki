@@ -139,22 +139,29 @@ Ownership and idea are specific for us except frameworks.
 
 ### d.Dynamic model
 
-![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/Dynamic%20Model.png)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/Dynamic%20Model.png)
 
 ### e.User interface—navigational paths and screen mock-ups
 
+### Login Page:
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Login.png)
 
+### Register:
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Register.png)
 
+### Home Page:
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Home.png)
 
+### My Pets Page:
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/My%20Pets.png)
 
+### Get Appointment Page:
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Get%20Appointment.png)
 
+### My Appointments Page:
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/My%20Appointments.png)
 
+### All Appointments Page:
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/All%20Appointments.png)
 
 ## 4.Glossary
