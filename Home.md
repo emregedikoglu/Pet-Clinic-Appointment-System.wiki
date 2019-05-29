@@ -1,4 +1,14 @@
-Welcome to the Cankaya-Software-Surfers's Pet Clinic Appointment System Project wiki!
+Welcome to the Cankaya-Software-Surfers's Pet Clinic Appointment System Project wiki. Pet Appointment System aims to make the taking, checking and scheduling appointments easy for pet owners. With an easy-to-use interface, every kind of user is able to add their pets and take appointments for them.
+Team Members:
+* Emre Gedikoğlu
+* Batuhan Hasanoğlu
+* Berkcan Çelik
+* Damla Yıldırım
+
+This Project is prepared as a term project for; 
+Cankaya University 
+CENG396 Software Engineering Spring Semester 
+[Piazza CENG396 Course Link](https://piazza.com/cankaya.edu.tr/spring2019/ceng396)
 
 
 * [Requirements](https://github.com/emregedikoglu/petclinicappointmentsystem/wiki/Requirements)
@@ -8,3 +18,7 @@ Welcome to the Cankaya-Software-Surfers's Pet Clinic Appointment System Project 
 * [RAD](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/wiki/Requirements-Analysis-Document-(RAD))
 
 * [SDD](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/wiki/System-Design-Document-(SDD))
+
+* [Installation]()
+
+* [User Manual]()
