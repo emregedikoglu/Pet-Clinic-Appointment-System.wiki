@@ -31,29 +31,29 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/Use%20Case%20Diagram%20Appointment%20System.jpg)
 ## UI Sketches:
 ### Login Page:
-![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Login.png)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Log%C4%B1n.jpg)
 ### Register Page:
-![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Register.png)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Reg%C4%B1ster.jpg)
 ### Home Page:
 Home page is the page where the pet owner users are redirected to the system after login.
 
-![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Home.png)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/HomePage.jpg)
 ### My Pets Page:
 My pets page is the page where the pet owner users can view the pets they have saved in the system.
 
-![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/My%20Pets.png)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/MyPets.jpg)
 ### My Appointments Page:
 My appointments page is the page where the pet owner users can view the appointments they have saved in the system.
 
-![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/My%20Appointments.png)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/MyAppo%C4%B1ntments.jpg)
 ### Get Appointment Page:
 Get appointment page is the page where the pet owner users can request an appointment from the system.
 
-![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Get%20Appointment.png)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/GetAppo%C4%B1ntment.jpg)
 ### All Appointments Page:
 The all appointments page is the page where vet users view all appointments in the system.
 
-![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/All%20Appointments.png)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/AllAppo%C4%B1nt.jpg)
 ## Key Use Cases:
 ###  User Log In/Register:
 1. A user presses the register button
