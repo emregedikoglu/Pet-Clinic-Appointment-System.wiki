@@ -56,7 +56,7 @@ In the [Github](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System) 
 
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Step1.jpg)
 
-Download spring tool suite then, steps are
+Download [spring tool suite](https://spring.io/tools) then, steps are
 
 -> File
 
