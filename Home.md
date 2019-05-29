@@ -7,9 +7,7 @@ Team Members:
 
 This Project is prepared as a term project for; 
 
-Cankaya University 
-
-CENG396 Software Engineering Spring Semester 
+Cankaya University CENG396 Software Engineering Spring Semester 
 
 [Piazza CENG396 Course Link](https://piazza.com/cankaya.edu.tr/spring2019/ceng396)
 
