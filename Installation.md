@@ -1,6 +1,6 @@
 ## Introduction
 
- Pet Appointment System aims to make the taking, checking and scheduling appointments easy for pet owners. With an easy-to-use interface, every kind of user is able to add their pets and take appointments for them.
+ Pet Clinic Appointment System aims to make the taking, checking and scheduling appointments easy for pet owners. With an easy-to-use interface, every kind of user is able to add their pets and take appointments for them.
 
 ##  Modules/Softwares
 
