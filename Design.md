@@ -32,7 +32,7 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UML/Use%20Case%20Diagram%20Appointment%20System.jpg)
 ## UI Sketches:
 ### Login Page:
-![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Login.png)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Log%C4%B1n.jpg)
 ### Register Page:
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Register.png)
 ### Home Page:
