@@ -34,11 +34,11 @@ Emre Gedikoğlu, Hasan Batuhan Hasanoğlu, Damla Yıldırım, Berkcan Çelik
 ### Login Page:
 ![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Log%C4%B1n.jpg)
 ### Register Page:
-![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Register.png)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Reg%C4%B1ster.jpg)
 ### Home Page:
 Home page is the page where the pet owner users are redirected to the system after login.
 
-![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/Home.png)
+![](https://github.com/emregedikoglu/Pet-Clinic-Appointment-System/blob/master/UI%20Sketches/HomePage.jpg)
 ### My Pets Page:
 My pets page is the page where the pet owner users can view the pets they have saved in the system.
 
